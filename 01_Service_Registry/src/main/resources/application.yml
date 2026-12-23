@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: 01_Service_Registry
+    
+server:
+  port: 8761 #bcz, our microservices can be auto registered with the Eureka Server. If service-registry project running on any other port number then we have to register clients with service-registry manually.
+  
+eureka:
+  client:
+    register-with-eureka: false #by default, this application register/behaves as client also. But we don't want that, we want this to be act as Server only. Our clients are actual Microservices.
